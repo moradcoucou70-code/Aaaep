@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html class="js-disabled" lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="Contrôler l&#39;authenticité des résultats de Tests Psychotechniques" />
+    <link rel="preload" href="app.css?id=06bae6e0ed0416e5dd818caffaee4778" as="style" />
+    <link rel="stylesheet" href="app.css?id=06bae6e0ed0416e5dd818caffaee4778" />
+    <link rel="preload" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" as="style" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- External Scripts -->
+    <script src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async="">
+    </script>
+    <title>
+      AAAEP – Contrôle de votre test psychotechnique
+    </title>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+                event: &#39;datalayer_ready&#39;,
+                content_group: &#39;Page Contrôle&#39;,
+                user_data: {
+                                                user_id: &#34;&#34;,
+                        firstname: &#34;&#34;,
+                        lastname: &#34;&#34;,
+                        email: &#34;&#34;,
+                        phone: &#34;&#34;,
+                        city: &#34;&#34;,
+                        postal_code: &#34;&#34;,
+                        country: &#34;&#34;
+                                        }
+        });
+    </script>
+    <script type="text/javascript">
+      window._uxa = window._uxa || [];
+	window._uxa.push([&#34;setCustomVariable&#34;, 1, &#34;page_type&#34;, &#39;Page Contrôle&#39;]);
+    </script>
+    <script>
+      window [&#39;gtag_enable_tcf_support&#39;] = true;
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({
+                        &#39;gtm.start&#39;:
+                            new Date().getTime(), event: &#39;gtm.js&#39;
+                });
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s), dl = l != &#39;dataLayer&#39; ? &#39;&amp;l=&#39; + l : &#39;&#39;;
+                j.async = true;
+                j.src =
+                    &#39;https://msr.aaaep.fr/xdu11wzway5st0a.js?id=&#39; + i + dl;
+                f.parentNode.insertBefore(j, f);
+        })(window, document, &#39;script&#39;, &#39;dataLayer&#39;, &#39;GTM-WJTNJCD&#39;);
+    </script>
+    <!-- End Google Tag Manager -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="user-scalable=yes, initial-scale=1, width=device-width" />
+    <meta name="theme-color" content="#355689" />
+    <meta name="msapplication-navbutton-color" content="#355689" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="#355689" />
+    <meta name="author" content="AAAEP" />
+    <meta name="copyright" content="AAAEP" />
+    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Tests Psychotechniques" />
+    <link rel="manifest" href="/favicon/site.webmanifest" />
+    <meta itemprop="name" content="AAAEP - Test Psychotechnique pour Permis de Conduire" />
+    <meta itemprop="description" content="Permis et Test Psychotechnique, Pour Permis Suspendu, Annulé ou Invalidé ? Réservez Votre Test Et Récupérez Rapidement Votre Permis De Conduire" />
+    <meta itemprop="image" content="https://www.aaaep.fr/images/aaaep-tests-psychotechniques-logo.jpg" />
+    <link rel="author" href="https://plus.google.com/+AaaepFr" />
+    <link rel="publisher" href="https://plus.google.com/+AaaepFr" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@AAAEP" />
+    <meta name="twitter:title" content="AAAEP Tests Psychotechniques pour la récupération du permis de conduire" />
+    <meta name="twitter:description" content="Suspension, Invalidation ou Annulation du permis de conduire, venez retrouver l&#39;actualité de la route par AAAEP" />
+    <meta name="twitter:image:src" content="https://www.aaaep.fr/images/aaaep-tests-psychotechniques-logo.jpg" />
+    <meta name="twitter:url" content="https://twitter.com/aaaep_actu" />
+    <meta name="twitter:domain" content="AAAEP" />
+    <meta property="og:title" content="AAAEP Centre National de Tests Psychotechniques" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.aaaep.fr" />
+    <meta property="og:image" content="https://www.aaaep.fr/images/aaaep-tests-psychotechniques-logo.jpg" />
+    <meta property="og:description" content="Permis et Test Psychotechnique, Pour Permis Suspendu, Annulé ou Invalidé ? Réservez Votre Test Et Récupérez Rapidement Votre Permis De Conduire" />
+    <meta property="og:site_name" content="AAAEP - Test Psychotechnique pour Permis de Conduire" />
+    <meta property="fb:app_id" content="388149837951227" />
+    <meta property="author" content="AAAEP" />
+    <meta property="article:author" content="https://www.facebook.com/icicpermis/" />
+    <meta property="article:publisher" content="https://www.facebook.com/icicpermis/" />
+    <link rel="canonical" href="https://www.aaaep.fr/controle/info?user_id=1233326090&amp;user_date=2023-04-18" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200;400;700&display=swap" rel="stylesheet">
+    <noscript>
+      &lt;style&gt;
+			.datas__nojs {
+				display: flex !important;
+			}
+		&lt;/style&gt;
+    </noscript>
+    <script>
+      document.documentElement.classList.remove(&#34;js-disabled&#34;);
+    </script>
+  </head>
+  <body id="aaaep">
+    <header id="header" class=" header__normal header__normal--logoOnly lg:flex lg:flex-col-reverse  ">
+      <div class="w-full bg-white z-40 shadow" id="header-navigation">
+        <div class="container h-menu-scroll flex flex-row items-center down-lg:px-4 down-lg:justify-between">
+          <a class="brand lg:mr-auto lg:flex lg:flex-row lg:items-center justify-center  flex flex-row items-center" href="/">          <img class="h-14" alt="Centre National de Tests Psychotechniques" src="https://www.aaaep.fr/assets/images/centre-national-de-tests-psychotechniques-v5.png" />
+</a>
+        </div>
+      </div>
+      <div id="height-guard">
+      </div>
+    </header>
+    <div class="offcanvas-login fixed z-999 top-0 bottom-0 bg-white transition-all duration-700 block max-w-lg w-full overflow-hidden -right-full">
+      <div id="header-close" class="close border-b border-gris-1 flex items-center justify-between px-4 text-xl h-numero mb-0">
+        <p class="font-bold uppercase text-base my-0">
+          Espace Candidat
+        </p>
+        <button class="bg-transparent px-5 py-1 transition-all duration-300 hover:bg-gray-100" aria-label="Fermer">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="content py-16 px-16 relative down-lg:p-8" id="login-content">
+        <p class="mb-4 text-4xl font-bold text-bleu-500">
+          Se connecter
+        </p>
+        <p class="text-lg">
+          Pas encore de compte ?
+          <a href="#" class="text-rose-500 font-bold" id="do-signup">          S&#39;inscrire en 2 minutes
+</a>
+        </p>
+        <form id="espace-do-login" class="py-6">
+          <input type="hidden" name="_token" value="T6odGBvNdn4A7LgEz30fj80ZLUAlRzKoNlVxl0wh" />
+          <div class="mb-6">
+            <label for="input-email" class="w-full block text-black font-semibold">
+              Adresse email
+            </label>
+            <input type="email" name="email" id="input-email" placeholder="votre@email.com" class="border-2 border-gray-100 w-full rounded-button p-4" required="" />
+          </div>
+          <div class="mb-6">
+            <label for="input-password" class="w-full block text-black font-semibold">
+              Mot de passe
+            </label>
+            <input type="password" name="password" id="input-password" placeholder="******" class="border-2 border-gray-100 w-full rounded-button p-4" required="" />
+          </div>
+          <div class="text-black text-14 leading-5 text-justify mb-8">
+            Vos données personnelles sont traitées par AAAEP à des fins de gestion de votre compte personnel. Pour
+                en savoir plus sur vos données et vos droits, consultez notre
+            <a target="_blank" class="font-bold text-black text-inherit" href="/aaaep/protection-des-donnees.html" title="Politique de protection des données">            Politique de
+                    confidentialité
+</a>
+            .
+          </div>
+          <div class="input-button">
+            <button type="submit" id="btn-login" class="block w-full bg-bleu-500 text-white font-semibold px-4 py-3 rounded-button shadow-md hover:bg-bleu-700 transition-all duration-300">
+              Se
+                    connecter
+            </button>
+            <a href="#" id="btn-pwd-forget" class="mt-5 block text-base font-bold text-center underline text-black">            J&#39;ai oublié mon mot de
+                    passe
+</a>
+          </div>
+        </form>
+      </div>
+      <div class="content py-16 px-16 relative down-lg:p-8 hidden" id="signup-content">
+        <p class="mb-4 text-4xl font-bold text-bleu-500">
+          S&#39;inscrire
+        </p>
+        <p class="text-lg">
+          ou
+          <a href="#" id="do-login" class="text-rose-500 font-bold">          Se connecter directement
+</a>
+        </p>
+        <form id="espace-do-signup" class="py-6">
+          <input type="hidden" name="_token" value="T6odGBvNdn4A7LgEz30fj80ZLUAlRzKoNlVxl0wh" />
+          <div class="mb-6">
+            <label for="s-input-prenom" class="w-full block text-black font-semibold">
+              Prénom
+            </label>
+            <input type="text" name="prenom" id="s-input-prenom" placeholder="Votre prénom" class="border-2 border-gray-100 w-full rounded-button p-4" required="" />
+          </div>
+          <div class="mb-6">
+            <label for="s-input-nom" class="w-full block text-black font-semibold">
+              Nom
+            </label>
+            <input type="text" name="nom" id="s-input-nom" placeholder="Votre nom" class="border-2 border-gray-100 w-full rounded-button p-4" required="" />
+          </div>
+          <div class="mb-6">
+            <label for="s-input-email" class="w-full block text-black font-semibold">
+              Adresse email
+            </label>
+            <input type="email" name="email" id="s-input-email" placeholder="votre@email.com" class="border-2 border-gray-100 w-full rounded-button p-4" required="" />
+          </div>
+          <div class="text-black text-14 leading-5 text-justify mb-8">
+            Vos données personnelles sont traitées par AAAEP à des fins de gestion de votre compte personnel. Pour
+                en savoir plus sur vos données et vos droits, consultez notre
+            <a target="_blank" class="font-bold text-black text-inherit" href="/aaaep/protection-des-donnees.html" title="Politique de protection des données">            Politique de
+                    confidentialité
+</a>
+            .
+          </div>
+          <div class="input-button">
+            <button type="submit" id="btn-signup" class="block w-full bg-bleu-500 text-white font-semibold px-4 py-3 rounded-button shadow-md hover:bg-bleu-700 transition-all duration-300">
+              S&#39;inscrire
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div id="overlay-login" class="z-70 fixed inset-0 hidden lg:hidden opacity-100 h-screen bg-gray-900 bg-opacity-50 cursor-pointer">
+    </div>
+    <div id="popin__contact" class="popin__contact popin__contact--display down-lg:hidden">
+      <div class="bg-green-700 contact__btn">
+        <span>        RDV par Téléphone
+</span>
+        <i class="icon icon-phone text-white text-lg"></i>
+      </div>
+      <div class="contact__numbers">
+        <h2 class="text-2xl mt-0 mb-2">
+          Contactez-nous
+        </h2>
+        <p class="text-lg text-gray-600 mb-5">
+          Notre équipe est disponible pour vous répondre rapidement
+        </p>
+        <a href="tel:0179755010" class="text-3xl font-extrabold">        01 79 75 50 10
+</a>
+      </div>
+    </div>
+    <main class="my-6 lg:my-16 lg:py-8 relative main-content" id="main">
+      <div class="page__control py-9">
+        <div class="mb-4 max-w-md mx-auto">
+          <img alt="Logo AAAEP" src="logo.svg" />
+        </div>
+        <div class="container down-lg:px-4">
+          <div class="mb-4 lg:max-w-60-p bg-white mx-auto border-2 rounded-button border-bleu-500 overflow-hidden shadow-md" style="font-family:'Nunito', sans-serif;">
+            <h2 class="my-0 bg-bleu-500 text-white text-center px-3 py-5">
+              Authentification du
+                                        résultat de test psychotechnique
+            </h2>
+            <div class="px-3 py-5 flex flex-row flex-wrap">
+              <p class="font-bold w-full lg:w-1/2 lg:text-right lg:pr-2 mb-0">
+                ID du
+                                                candidat
+              </p>
+              <p class="w-full lg:w-1/2 lg:pl-2 mb-0">
+                1233326090
+              </p>
+              <p class="font-bold w-full lg:w-1/2 lg:text-right mt-2 lg:pr-2 mb-0">
+                Date du
+                                                test
+                                                psychotechnique
+              </p>
+              <p class="w-full lg:w-1/2 lg:pl-2 mt-2 mb-0 lg:font-bold">
+                Vendredi 27 mars 2026
+              </p>
+              <p class="font-bold w-full lg:w-1/2 lg:text-right mt-2 lg:pr-2 mb-0">
+                Nom &amp;
+                                                prénom du
+                                                candidat
+              </p>
+              <p class="w-full lg:w-1/2 lg:pl-2 mt-2 mb-0 lg:font-bold">
+                KANKILIC Morad
+              </p>
+              <p class="font-bold w-full lg:w-1/2 lg:text-right mt-2 lg:pr-2 mb-0">
+                Résultat du
+                                                test
+                                                psychotechnique
+              </p>
+              <p class="w-full lg:w-1/2 lg:pl-2 mt-2 mb-0 text-green-600">
+                AVIS FAVORABLE
+              </p>
+              <p class="font-bold w-full lg:w-1/2 lg:text-right mt-2 lg:pr-2 mb-0">
+                Nom du
+                                                psychologue
+                                                évaluateur
+              </p>
+              <p class="w-full lg:w-1/2 lg:pl-2 mt-2 mb-0">
+                SANJINES MAS Mateza
+              </p>
+            </div>
+          </div>
+          <div class="lg:max-w-60-p mx-auto down-lg:gap-y-2 lg:gap-x-2 flex flex-col lg:flex-row justify-between items-center">
+            <a class="text-base bg-rose-500 text-white font-semibold px-4 py-3 rounded-button shadow-md hover:bg-rose-700 hover:text-white text-center transition-all duration-300 w-full lg:w-1/2" href="/controle" title="Vérifier l&#39;authenticité d&#39;un résultat de test psychotechnique">            <i class="fas fa-folder-open"></i>
+            VERIFIER DE NOUVEAU
+</a>
+            <a class="text-base bg-rose-500 text-white font-semibold px-4 py-3 rounded-button shadow-md hover:bg-rose-700 hover:text-white text-center transition-all duration-300 w-full lg:w-1/2" href="/" title="Retourner à la page d&#39;accueil">            <i class="fas fa-undo"></i>
+            RETOURNER SUR AAAEP.FR
+</a>
+          </div>
+        </div>
+      </div>
+      <div class="container mt-16">
+        <div class="lg:max-w-60-p mx-auto">
+          <h2 class="text-center">
+            Questions fréquentes
+          </h2>
+          <div class="page__accordion page__accordion--mini" data-accordion="" data-icon="plus" data-exclusive="false" data-opened-first="true">
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Comment vérifier l&#39;authenticité d&#39;un compte rendu de test psychotechnique ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Pour vérifier l&#39;authenticité d&#39;un compte rendu, saisissez la référence unique
+            inscrit sur le test psychotechnique dans le champ de vérification de cette page.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Où trouver la référence unique sur le compte rendu ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                La référence unique est indiqué au début du document : &#34;entrez la référence
+            sur www.aaaep.fr/controle - ID Unique&#34;.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Que faire si la référence unique ne fonctionne pas ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Si la référence unique ne fonctionne pas, veuillez d&#39;abord vérifier
+            l&#39;exactitude du code saisi. Si le problème persiste, contactez notre
+            support à secretarait@aaaep.fr en joignant une copie du document
+            concerné ou au 01 79 75 50 10.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Comment les filigranes contribuent-ils à la sécurité du document ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Les filigranes ajoutent une couche de sécurité en rendant le document
+            difficile à modifier. Ils comprennent une image géométrique complexe et
+            une phrase répétée avec des informations spécifiques au test et au
+            candidat.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Que contient le QR code et comment l&#39;utiliser ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Le QR code contient des informations cryptées sur le document. En le scannant
+            avec un lecteur de QR code, vous serez redirigé vers notre page de
+            vérification pour confirmer l&#39;authenticité du document.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Pourquoi est-il crucial de vérifier l&#39;authenticité des comptes
+                </h3>
+              </div>
+              <div class="accordion__content">
+                La vérification de l&#39;authenticité garantit que les résultats du test sont
+            valides et n&#39;ont pas été altérés, ce qui est essentiel pour assurer
+            l&#39;intégrité des démarches administratives liées au permis de
+            conduire.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Que faire en cas de soupçon de falsification d&#39;un document ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Si vous suspectez qu&#39;un document a été falsifié, contactez immédiatement
+            notre support au 01 79 75 50 10 à secretariat@aaaep.fr. Toute tentative
+            de falsification sera poursuivie en justice.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Quels sont les éléments de sécurité présents sur le document ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Le document comporte deux filigranes : une image géométrique complexe et une
+            phrase répétée indiquant la date du test, l&#39;ID unique du candidat, et un
+            avertissement légal. De plus, un QR
+            code est inclus.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Quelle action entreprendre si un document est suspect ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Si un document est suspect, contactez nous au 01 79 75 50 10 ou à
+            secretariat@aaaep.fr avec les détails du document. Nous prendrons les
+            mesures nécessaires pour enquêter et, le cas échéant, informer les
+            autorités compétentes.
+              </div>
+            </div>
+            <div class="accordion__item">
+              <div class="accordion__header flex justify-between gap-x-4 items-center">
+                <h3>
+                  Quelles sont les conséquences légales d&#39;une falsification ?
+                </h3>
+              </div>
+              <div class="accordion__content">
+                Toute tentative de falsification ou de distribution non autorisée de nos
+            documents sera poursuivie en justice. Nous travaillons en étroite
+            collaboration avec les autorités pour prévenir et traiter toute
+            fraude.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="inline-block w-full bg-gray-200" id="footer">
+      <trustpilot-footer>
+      </trustpilot-footer>
+      <div class="my-10 lg:my-0 lg:py-10">
+        <div class="container grid grid-cols-2 lg:grid-cols-4 gap-x-4 gap-y-2">
+          <div class="lg:order-2">
+            <a class="mt-4 mb-4 font-extrabold text-base text-black text-left block" href="/aaaep/demarches-recuperer-permis-apres-tests-psychotechniques.html" title="Récupérer son Permis de Conduire">            Récupérer son permis
+</a>
+            <a class="mt-4 mb-2 font-extrabold text-base text-black text-left block" href="/aaaep/test-psychotechnique-permis.html" title="Test psychotechnique pour Permis de Conduire">            Test Psychotechnique
+                    Permis
+</a>
+            <ul class="pl-5">
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/suspension-permis-conduire-test-psychotechnique.html">                Suspension
+                            Permis
+                            de Conduire
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/annulation-permis-conduire-test-psychotechnique.html">                Annulation
+                            Permis
+                            de Conduire
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/invalidation-permis-conduire-test-psychotechnique.html">                Invalidation
+                            Permis de Conduire
+</a>
+              </li>
+            </ul>
+            <a class="mt-4 mb-2 font-extrabold text-base text-black text-left block" href="/aaaep/entrainement-test-psychotechnique-permis.php" title="Entrainement Inclus pour réussir son Test Psychotechnique pour permis">            Entraînement
+                    au test psychotechnique
+</a>
+            <ul class="pl-5">
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/preparation-conseil-entrainement-grauit-test-psychotechnique-permis.html">                Conseil
+                            Pratique au Test Psychotechnique
+</a>
+              </li>
+            </ul>
+            <a class="mt-4 mb-4 font-extrabold text-base text-black text-left block" href="/aaaep/permis-conduire.html" title="Législation du Permis de conduire">            Législation
+                    du Permis de conduire
+</a>
+            <a class="mt-4 mb-4 font-extrabold text-base text-black text-left block" href="/blog-tests-psychotechniques/" title="Blog de Test Psychotechnique pour Permis de Conduire">            Blog de Test
+                    Psychotechnique pour Permis de Conduire
+</a>
+          </div>
+          <div class="lg:order-3">
+            <a class="mt-4 mb-4 font-extrabold text-base text-black text-left block" href="/aaaep/questions-frequentes-test-psychotechnique-pour-permis.html" title="Questions fréquentes sur les tests psychotechniques pour permis">            Questions sur
+                    le test psychotechnique
+</a>
+            <a class="mt-4 mb-2 font-extrabold text-base text-black text-left block" href="/aaaep/visite-medicale-et-test-psychotechnique.html" title="Test Psychotechnique et Visite Médicale pour Permis">            Visite Médicale
+                    pour permis
+</a>
+            <ul class="pl-5">
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/coordonnees-prefecture-processus-visite-medicale-examen-psychotechnique.html">                Ma
+                            préfecture et moi
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/medecin-agree-visite-medicale-test-psychotechnique.html">                Où
+                            trouver mon
+                            médecin agréé ?
+</a>
+              </li>
+            </ul>
+            <a class="mt-4 mb-2 font-extrabold text-base text-black text-left block" href="/aaaep/aaaep-organisme-de-formation-professionnel.html" title="AAAEP Organisme de formation à Paris et en région">            Tests psychotechniques
+                    professionnels
+</a>
+            <ul class="pl-5">
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/agent-territorial-publique-collectivite-test-psychotechnique.html" title="Tests psychotechniques et conducteurs de la fonction publique">                Tests
+                            Psychotechniques et conducteurs de la fonction publique
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/caces-conducteur-engin-chantier-test-psychotechnique.html" title="Tests Psychotechniques pour les professionnels du privé">                Tests
+                            Psychotechniques pour les professionnels du privé
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/test-psychotechnique-professionnel-conducteur-train-ratp-sncf.html">                Tests
+                            Psychotechniques pour les conducteurs de trains
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/test-psychotechnique-police-asvp.html">                Test
+                            Psychotechnique
+                            police
+                            municipale
+</a>
+              </li>
+            </ul>
+          </div>
+          <div class="lg:order-1">
+            <a class="mt-4 mb-4 font-extrabold text-base text-black text-left block" href="/tests-psychotechniques.php" title="Tous les tests psychotechnique">            Tous les
+                    tests psychotechnique
+</a>
+            <ul class="pl-5">
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/95/val-d-oise" title="Test psychotechnique Val-d&#39;Oise (95)">                Test psychotechnique
+                            Val-d&#39;Oise (95)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/59/nord" title="Test psychotechnique Nord (59)">                Test psychotechnique Nord (59)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/77/seine-et-marne" title="Test psychotechnique Seine-et-Marne (77)">                Test psychotechnique
+                            Seine-et-Marne (77)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/38/isere" title="Test psychotechnique Isère (38)">                Test psychotechnique Isère
+                            (38)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/69/rhone" title="Test psychotechnique Rhône (69)">                Test psychotechnique Rhône
+                            (69)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/91/essonne" title="Test psychotechnique Essonne (91)">                Test psychotechnique
+                            Essonne (91)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/78/yvelines" title="Test psychotechnique Yvelines (78)">                Test psychotechnique
+                            Yvelines (78)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/33/gironde" title="Test psychotechnique Gironde (33)">                Test psychotechnique
+                            Gironde (33)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/13/bouches-du-rhone" title="Test psychotechnique Bouches-du-Rhône (13)">                Test
+                            psychotechnique Bouches-du-Rhône (13)
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/test-psychotechnique/44/loire-atlantique" title="Test psychotechnique Loire-Atlantique (44)">                Test
+                            psychotechnique Loire-Atlantique (44)
+</a>
+              </li>
+            </ul>
+            <p class="mt-6 mb-2 font-extrabold text-base text-black text-left">
+              En savoir plus sur AAAEP
+            </p>
+            <ul class="pl-5">
+              <li>
+                <!-- Lien vers le dossier de presse (PDF à placer dans /doc/dossier-presse.pdf) -->
+                <a class="text-sm pl-2" href="/doc/Dossier-Presse-AAAEP.pdf" title="Dossier de presse AAAEP" target="_blank" rel="noopener">                Dossier presse
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aaaep/qui-sommes-nous.html" title="Qui sommes nous">                Qui sommes-nous ?
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="https://psychologue.aaaep.fr" title="Rejoindre AAAEP" target="_blank" rel="noopener">                Nous rejoindre
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/aac" title="Comparez AAAEP vs. AAC">                Comparez AAAEP vs. AAC
+</a>
+              </li>
+              <li>
+                <a class="text-sm pl-2" href="/acca" title="Comparez AAAEP vs. ACCA">                Comparez AAAEP vs. ACCA
+</a>
+              </li>
+            </ul>
+          </div>
+          <div class="lg:order-4">
+            <p class="mt-4 mb-2 font-extrabold text-base text-black text-left block">
+              Les Tests par
+								Départements
+            </p>
+            <select id="departement-test" class="w-full max-w-full py-3 px-2 rounded-button text-sm" aria-label="Liste des tests psychotechniques par département">
+              <option value="" disabled="" selected="">
+                Choisir un département
+              </option>
+            </select>
+            <p class="mt-4 mb-2 font-extrabold text-base text-black text-left block">
+              Les Préfectures
+								de France
+            </p>
+            <select id="prefecture-test" class="w-full max-w-full py-3 px-2 rounded-button text-sm" aria-label="Liste des préfectures de France">
+              <option value="" disabled="" selected="">
+                Choisir une préfecture
+              </option>
+            </select>
+            <noscript>
+              &lt;div class=&#34;mt-4&#34;&gt;
+									&lt;p class=&#34;mb-2 font-extrabold text-base text-black text-left&#34;&gt;Tests psychotechniques par
+										département (mode sans JavaScript)&lt;/p&gt;
+									&lt;ul class=&#34;pl-5 list-disc&#34;&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/01/ain&#34;&gt;01 - Ain&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/02/aisne&#34;&gt;02 - Aisne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/03/allier&#34;&gt;03 - Allier&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/04/alpes-de-haute-provence&#34;&gt;04 - Alpes-de-Haute-Provence&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/05/hautes-alpes&#34;&gt;05 - Hautes-Alpes&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/06/alpes-maritimes&#34;&gt;06 - Alpes-Maritimes&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/07/ardeche&#34;&gt;07 - Ardèche&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/08/ardennes&#34;&gt;08 - Ardennes&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/09/ariege&#34;&gt;09 - Ariège&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/10/aube&#34;&gt;10 - Aube&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/11/aude&#34;&gt;11 - Aude&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/12/aveyron&#34;&gt;12 - Aveyron&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/13/bouches-du-rhone&#34;&gt;13 - Bouches-du-Rhône&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/14/calvados&#34;&gt;14 - Calvados&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/15/cantal&#34;&gt;15 - Cantal&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/16/charente&#34;&gt;16 - Charente&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/17/charente-maritime&#34;&gt;17 - Charente-Maritime&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/18/cher&#34;&gt;18 - Cher&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/19/correze&#34;&gt;19 - Corrèze&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/20/corse&#34;&gt;20 - Corse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/21/cote-d-or&#34;&gt;21 - Côte d&#39;or&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/22/cotes-d-armor&#34;&gt;22 - Côtes d&#39;Armor&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/23/creuse&#34;&gt;23 - Creuse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/24/dordogne&#34;&gt;24 - Dordogne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/25/doubs&#34;&gt;25 - Doubs&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/26/drome&#34;&gt;26 - Drôme&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/27/eure&#34;&gt;27 - Eure&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/28/eure-et-loir&#34;&gt;28 - Eure-et-Loir&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/29/finistere&#34;&gt;29 - Finistère&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/30/gard&#34;&gt;30 - Gard&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/31/haute-garonne&#34;&gt;31 - Haute garonne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/32/gers&#34;&gt;32 - Gers&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/33/gironde&#34;&gt;33 - Gironde&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/34/herault&#34;&gt;34 - Hérault&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/35/ille-et-vilaine&#34;&gt;35 - Ille-et-Vilaine&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/36/indre&#34;&gt;36 - Indre&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/37/indre-et-loire&#34;&gt;37 - Indre-et-Loire&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/38/isere&#34;&gt;38 - Isère&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/39/jura&#34;&gt;39 - Jura&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/40/landes&#34;&gt;40 - Landes&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/41/loir-et-cher&#34;&gt;41 - Loir-et-Cher&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/42/loire&#34;&gt;42 - Loire&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/43/haute-loire&#34;&gt;43 - Haute loire&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/44/loire-atlantique&#34;&gt;44 - Loire Atlantique&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/45/loiret&#34;&gt;45 - Loiret&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/46/lot&#34;&gt;46 - Lot&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/47/lot-et-garonne&#34;&gt;47 - Lot et Garonne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/48/lozere&#34;&gt;48 - Lozère&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/49/maine-et-loire&#34;&gt;49 - Maine et Loire&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/50/manche&#34;&gt;50 - Manche&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/51/marne&#34;&gt;51 - Marne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/52/haute-marne&#34;&gt;52 - Haute Marne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/53/mayenne&#34;&gt;53 - Mayenne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/54/meurthe-et-moselle&#34;&gt;54 - Meurthe et Moselle&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/55/meuse&#34;&gt;55 - Meuse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/56/morbihan&#34;&gt;56 - Morbihan&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/57/moselle&#34;&gt;57 - Moselle&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/58/nievre&#34;&gt;58 - Nièvre&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/59/nord&#34;&gt;59 - Nord&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/60/oise&#34;&gt;60 - Oise&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/61/orne&#34;&gt;61 - Orne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/62/pas-de-calais&#34;&gt;62 - Pas de Calais&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/63/puy-de-dome&#34;&gt;63 - Puy de Dôme&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/64/pyrenees-atlantiques&#34;&gt;64 - Pyrénées Atlantiques&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/65/hautes-pyrenees&#34;&gt;65 - Hautes Pyrénées&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/66/pyrenees-orientales&#34;&gt;66 - Pyrénées Orientales&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/67/bas-rhin&#34;&gt;67 - Bas Rhin&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/68/haut-rhin&#34;&gt;68 - Haut Rhin&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/69/rhone&#34;&gt;69 - Rhône&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/70/haute-saone&#34;&gt;70 - Haute Saône&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/71/saone-et-loire&#34;&gt;71 - Saône et Loire&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/72/sarthe&#34;&gt;72 - Sarthe&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/73/savoie&#34;&gt;73 - Savoie&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/74/haute-savoie&#34;&gt;74 - Haute Savoie&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/75/paris&#34;&gt;75 - Paris&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/76/seine-maritime&#34;&gt;76 - Seine Maritime&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/77/seine-et-marne&#34;&gt;77 - Seine-et-Marne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/78/yvelines&#34;&gt;78 - Yvelines&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/79/deux-sevres&#34;&gt;79 - Deux Sèvres&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/80/somme&#34;&gt;80 - Somme&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/81/tarn&#34;&gt;81 - Tarn&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/82/tarn-et-garonne&#34;&gt;82 - Tarn et Garonne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/83/var&#34;&gt;83 - Var&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/84/vaucluse&#34;&gt;84 - Vaucluse&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/85/vendee&#34;&gt;85 - Vendée&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/86/vienne&#34;&gt;86 - Vienne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/87/haute-vienne&#34;&gt;87 - Haute Vienne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/88/vosge&#34;&gt;88 - Vosge&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/89/yonne&#34;&gt;89 - Yonne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/90/territoire-de-belfort&#34;&gt;90 - Territoire de
+												Belfort&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34; href=&#34;/test-psychotechnique/91/essonne&#34;&gt;91 - Essonne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/92/hauts-de-seine&#34;&gt;92 - Hauts-de-Seine&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/93/seine-saint-denis&#34;&gt;93 - Seine-Saint-Denis&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/94/val-de-marne&#34;&gt;94 - Val-de-Marne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/test-psychotechnique/95/val-d-oise&#34;&gt;95 - Val-d&#39;Oise&lt;/a&gt;&lt;/li&gt;
+									&lt;/ul&gt;
+
+									&lt;p class=&#34;mt-6 mb-2 font-extrabold text-base text-black text-left&#34;&gt;Préfectures par
+										département (mode sans JavaScript)&lt;/p&gt;
+									&lt;ul class=&#34;pl-5 list-disc&#34;&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-ain-01.html&#34;&gt;01 - Ain&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-aisne-02.html&#34;&gt;02 - Aisne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-allier-03.html&#34;&gt;03 - Allier&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-alpes-de-haute-provence-04.html&#34;&gt;04 - Alpes de haute
+												provence&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-hautes-alpes-05.html&#34;&gt;05 - Hautes alpes&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-alpes-maritimes-06.html&#34;&gt;06 - Alpes maritimes&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-ardeche-07.html&#34;&gt;07 - Ardèche&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-ardennes-08.html&#34;&gt;08 - Ardennes&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-ariege-09.html&#34;&gt;09 - Ariège&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-aube-10.html&#34;&gt;10 - Aube&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-aude-11.html&#34;&gt;11 - Aude&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-aveyron-12.html&#34;&gt;12 - Aveyron&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-bouches-du-rhone-13.html&#34;&gt;13 - Bouches du rhône&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-calvados-14.html&#34;&gt;14 - Calvados&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-cantal-15.html&#34;&gt;15 - Cantal&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-charente-16.html&#34;&gt;16 - Charente&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-charente-maritime-17.html&#34;&gt;17 - Charente
+												maritime&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-cher-18.html&#34;&gt;18 - Cher&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-correze-19.html&#34;&gt;19 - Corrèze&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-corse-20.html&#34;&gt;20 - Corse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-cote-d-or-21.html&#34;&gt;21 - Côte d&#39;or&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-cotes-d-armor-22.html&#34;&gt;22 - Côtes d&#39;Armor&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-creuse-23.html&#34;&gt;23 - Creuse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-dordogne-24.html&#34;&gt;24 - Dordogne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-doubs-25.html&#34;&gt;25 - Doubs&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-drome-26.html&#34;&gt;26 - Drôme&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-eure-27.html&#34;&gt;27 - Eure&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-eure-et-loir-28.html&#34;&gt;28 - Eure et Loir&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-finistere-29.html&#34;&gt;29 - Finistère&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-gard-30.html&#34;&gt;30 - Gard&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haute-garonne-31.html&#34;&gt;31 - Haute garonne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-gers-32.html&#34;&gt;32 - Gers&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-gironde-33.html&#34;&gt;33 - Gironde&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-herault-34.html&#34;&gt;34 - Hérault&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-ille-et-vilaine-35.html&#34;&gt;35 - Ille et Vilaine&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-indre-36.html&#34;&gt;36 - Indre&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-indre-et-loire-37.html&#34;&gt;37 - Indre et Loire&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-isere-38.html&#34;&gt;38 - Isère&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-jura-39.html&#34;&gt;39 - Jura&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-landes-40.html&#34;&gt;40 - Landes&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-loir-et-cher-41.html&#34;&gt;41 - Loir et Cher&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-loire-42.html&#34;&gt;42 - Loire&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haute-loire-43.html&#34;&gt;43 - Haute loire&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-loire-atlantique-44.html&#34;&gt;44 - Loire Atlantique&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-loiret-45.html&#34;&gt;45 - Loiret&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-lot-46.html&#34;&gt;46 - Lot&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-lot-et-garonne-47.html&#34;&gt;47 - Lot et Garonne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-lozere-48.html&#34;&gt;48 - Lozère&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-maine-et-loire-49.html&#34;&gt;49 - Maine et Loire&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-manche-50.html&#34;&gt;50 - Manche&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-marne-51.html&#34;&gt;51 - Marne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haute-marne-52.html&#34;&gt;52 - Haute Marne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-mayenne-53.html&#34;&gt;53 - Mayenne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-meurthe-et-moselle-54.html&#34;&gt;54 - Meurthe et Moselle&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-meuse-55.html&#34;&gt;55 - Meuse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-morbihan-56.html&#34;&gt;56 - Morbihan&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-moselle-57.html&#34;&gt;57 - Moselle&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-nievre-58.html&#34;&gt;58 - Nièvre&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-nord-59.html&#34;&gt;59 - Nord&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-oise-60.html&#34;&gt;60 - Oise&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-orne-61.html&#34;&gt;61 - Orne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-pas-de-calais-62.html&#34;&gt;62 - Pas de Calais&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-puy-de-dome-63.html&#34;&gt;63 - Puy de Dôme&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-pyrenees-atlantiques-64.html&#34;&gt;64 - Pyrénées
+												Atlantiques&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-hautes-pyrenees-65.html&#34;&gt;65 - Hautes Pyrénées&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-pyrenees-orientales-66.html&#34;&gt;66 - Pyrénées
+												Orientales&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-bas-rhin-67.html&#34;&gt;67 - Bas Rhin&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haut-rhin-68.html&#34;&gt;68 - Haut Rhin&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-rhone-69.html&#34;&gt;69 - Rhône&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haute-saone-70.html&#34;&gt;70 - Haute Saône&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-saone-et-loire-71.html&#34;&gt;71 - Saône et Loire&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-sarthe-72.html&#34;&gt;72 - Sarthe&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-savoie-73.html&#34;&gt;73 - Savoie&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haute-savoie-74.html&#34;&gt;74 - Haute Savoie&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-paris-75.html&#34;&gt;75 - Paris&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-seine-maritime-76.html&#34;&gt;76 - Seine Maritime&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-seine-et-marne-77.html&#34;&gt;77 - Seine et Marne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-yvelines-78.html&#34;&gt;78 - Yvelines&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-deux-sevres-79.html&#34;&gt;79 - Deux Sèvres&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-somme-80.html&#34;&gt;80 - Somme&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-tarn-81.html&#34;&gt;81 - Tarn&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-tarn-et-garonne-82.html&#34;&gt;82 - Tarn et Garonne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-var-83.html&#34;&gt;83 - Var&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-vaucluse-84.html&#34;&gt;84 - Vaucluse&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-vendee-85.html&#34;&gt;85 - Vendée&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-vienne-86.html&#34;&gt;86 - Vienne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-haute-vienne-87.html&#34;&gt;87 - Haute Vienne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-vosges-88.html&#34;&gt;88 - Vosges&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-yonne-89.html&#34;&gt;89 - Yonne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-territoire-de-belfort-90.html&#34;&gt;90 - Territoire de
+												Belfort&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-essonne-91.html&#34;&gt;91 - Essonne&lt;/a&gt;&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-hauts-de-seine-92.html&#34;&gt;92 - Hauts de seine&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-seine-saint-denis-93.html&#34;&gt;93 - Seine Saint
+												Denis&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-val-de-marne-94.html&#34;&gt;94 - Val de Marne&lt;/a&gt;
+										&lt;/li&gt;
+										&lt;li&gt;&lt;a class=&#34;text-sm pl-2&#34;
+													 href=&#34;/coordonnees-prefecture-val-d-oise-95.html&#34;&gt;95 - Val d&#39;Oise&lt;/a&gt;&lt;/li&gt;
+									&lt;/ul&gt;
+								&lt;/div&gt;
+            </noscript>
+            <p class="mt-4 mb-2 font-extrabold text-base text-black text-left block">
+              Paiement
+                    Sécurisé
+            </p>
+            <ul class="no-style">
+              <li>
+                <a href="https://www.cmcicpaiement.fr/fr/faq/securite/" target="_blank" title="cic paiement sécurisé" rel="nofollow noreferrer">                <img class="lozad max-w-full p-2 bg-white rounded-button" data-src="cic-paiement-securise-2.png" alt="cic paiement sécurisé" width="148" />
+</a>
+              </li>
+            </ul>
+            <a class="mt-4 mb-4 font-extrabold text-base text-black text-left block" href="/controle">            Contrôlez votre résultat
+</a>
+          </div>
+          <div class="col-span-2 lg:col-span-4 lg:order-5 mt-4">
+            <ul class="no-style flex gap-2 justify-center w-full flex-wrap">
+              <li class="img-util">
+                <a href="https://www.legifrance.gouv.fr/" target="_blank" title="Site LegiFrance" rel="nofollow noreferrer">                <img class="lozad max-w-full h-9 lg:h-12 w-auto p-2 bg-white rounded-button" data-src="legifrance.jpg" alt="Site Legifrance" height="48" width="148" />
+</a>
+              </li>
+              <li class="img-util">
+                <a href="https://www.gouvernement.fr/" target="_blank" title="Site gouvernement.fr" rel="nofollow noreferrer">                <img class="lozad max-w-full h-9 lg:h-12 w-auto p-2 bg-white rounded-button" data-src="gouvernement-fr.jpg" alt="Site gouvernement.fr" height="48" width="148" />
+</a>
+              </li>
+              <li class="img-util">
+                <a href="https://connexion.mon.service-public.fr/auth/0?spid=https://portail.msp.gouv.fr&amp;minlvl=1&amp;mode=0&amp;failure_id=0" target="_blank" title="Site mon.service-public.fr" rel="nofollow noreferrer">                <img class="lozad max-w-full h-9 lg:h-12 w-auto p-2 bg-white rounded-button" data-src="mon-service-public-fr.jpg" alt="mon.service-public.fr" height="48" width="148" />
+</a>
+              </li>
+              <li class="img-util">
+                <a href="https://www.france.fr/" target="_blank" title="Site officiel france.fr" rel="nofollow noreferrer">                <img class="lozad max-w-full h-9 lg:h-12 w-auto p-2 bg-white rounded-button" data-src="france-fr.jpg" alt="Site france.fr" height="48" width="148" />
+</a>
+              </li>
+              <li class="img-util">
+                <a href="http://www.bloctel.gouv.fr/" target="_blank" title="Site bloctel.gouv.fr" rel="nofollow noreferrer">                <img class="lozad max-w-full p-2 bg-white rounded-button h-9 lg:h-12 w-auto" data-src="bloctel.png" alt="Site bloctel.gouv.fr" height="48" width="148" />
+</a>
+              </li>
+            </ul>
+            <p class="text-xs text-center mt-2">
+              * Liens externes menant sur des sites
+                    gouvernementaux
+                    non-affiliés à AAAEP.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-gray-800 text-gray-200 py-4">
+        <div class="container px-4 lg:px-0 flex flex-col flex-wrap justify-between lg:flex-row down-lg:items-center">
+          <div class="text-center mb-5 lg:mb-0">
+            <a class="border-b border-dotted pb-0.5 text-sm text-gray-200 hover:text-gray-50 transition-all duration-300" href="/aaaep/aaaep-mentions-legales.html" title="Mentions Légales">            Mentions
+                    Légales
+</a>
+            -
+            <a class="border-b border-dotted pb-0.5 text-sm text-gray-200 hover:text-gray-50 transition-all duration-300" href="/aaaep/cgv-aaaep-tests-psychotechniques.html" title="Conditions générales de vente des Tests Psychotechniques">            CGV
+</a>
+            -
+            <a class="border-b border-dotted pb-0.5 text-sm text-gray-200 hover:text-gray-50 transition-all duration-300" href="/aaaep/protection-des-donnees.html" title="Politique de protection des données">            Données
+                    Personnelles
+</a>
+            -
+            <a class="border-b border-dotted pb-0.5 text-sm text-gray-200 hover:text-gray-50 transition-all duration-300" href="/aaaep/test-psychotechnique-pas-cher-offre-remboursement.html" title="Offre de Remboursement de 50€ pour les Tests Psychotechniques + Code en ligne">            Offre
+                    de Remboursement
+</a>
+            -
+            <a class="border-b border-dotted pb-0.5 text-sm text-gray-200 hover:text-gray-50 transition-all duration-300" href="https://consumer-redress.ec.europa.eu/index_fr" target="_blank" title="Plateforme de Règlement en Ligne des Litiges">            Plateforme de Règlement en
+                    Ligne
+                    des Litiges (contact[at]aaaep.fr)
+</a>
+          </div>
+          <ul class="no-style">
+            <li class="text-xl mb-0 inline-block">
+              <a class="text-gray-200 hover:text-gray-50 transition-all duration-300 px-1.5" href="https://www.facebook.com/centreAAAEP/" target="_blank" title="Compte Facebook AAAEP">              <i class="icon-facebook"></i>
+</a>
+            </li>
+            <li class="text-xl mb-0 inline-block">
+              <a class="text-gray-200 hover:text-gray-50 transition-all duration-300 px-1.5" href="https://www.instagram.com/aaaep_test_psychotechnique/" target="_blank" title="Compte Instagram AAAEP">              <i class="icon-instagram"></i>
+</a>
+            </li>
+            <li class="text-xl mb-0 inline-block">
+              <a class="text-gray-200 hover:text-gray-50 transition-all duration-300 px-1.5" href="https://twitter.com/AAAEP_Actu" target="_blank" title="Compte Twitter AAAEP">              <i class="icon-twitter"></i>
+</a>
+            </li>
+            <li class="text-xl mb-0 inline-block">
+              <a class="text-gray-200 hover:text-gray-50 transition-all duration-300 px-1.5" href="https://www.youtube.com/channel/UCTtCq6OFa9ABJeAdZpXdNrA" target="_blank" title="Compte Youtube AAAEP">              <i class="icon-youtube"></i>
+</a>
+            </li>
+            <li class="text-xl mb-0 inline-block">
+              <a class="text-gray-200 hover:text-gray-50 transition-all duration-300 px-1.5" href="https://fr.linkedin.com/company/aaaeptestpsy" target="_blank" title="Linkedin AAAEP">              <i class="icon-linkedin"></i>
+</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="/assets/js/footer-selects.js" defer="">
+    </script>
+    <script src="/assets/js/controle.js?id=67807614d622e2a861b029989012bce0">
+    </script>
+  </body>
+</html>
